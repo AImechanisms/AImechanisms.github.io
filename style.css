@@ -431,3 +431,8 @@ p.note {
   line-height: 1;
   letter-spacing: -0.02em;
 }
+
+.no-dividers article + article {
+  padding-top: 0;
+  border-top: 0;
+}

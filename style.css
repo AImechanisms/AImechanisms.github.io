@@ -396,6 +396,10 @@ p.note {
   font-size: 0.9rem;
 }
 
+.site-footer a {
+  text-decoration: none;
+}
+
 .site-footer a:hover {
   text-decoration: underline;
 }

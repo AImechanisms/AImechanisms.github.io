@@ -456,6 +456,10 @@ p.note {
   letter-spacing: -0.02em;
 }
 
+.featured-papers > p:last-child {
+  margin-top: 3.5rem;
+}
+
 .no-dividers article + article {
   margin-top: 2.5rem;
   padding-top: 0;

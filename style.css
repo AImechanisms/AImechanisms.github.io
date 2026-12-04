@@ -77,7 +77,7 @@ a:focus-visible {
 }
 
 .site-header {
-  border-bottom: 1px solid var(--line);
+  border-bottom: 2px solid var(--line);
 }
 
 .wordmark {
@@ -165,7 +165,7 @@ h1 {
   max-width: 100%;
   margin: 1.4rem 0 0;
   padding: 0.65rem 0 0;
-  border-top: 1px solid var(--line);
+  border-top: 2px solid var(--line);
   list-style: none;
 }
 
@@ -211,7 +211,7 @@ h1 {
   grid-template-columns: minmax(12rem, 31%) minmax(0, 1fr);
   gap: clamp(1rem, 4vw, 4rem);
   padding-block: clamp(2rem, 4.6vw, 4.5rem);
-  border-top: 1px solid var(--line);
+  border-top: 2px solid var(--line);
   scroll-margin-top: 1rem;
 }
 
@@ -277,7 +277,7 @@ h3 {
 .research-list article + article {
   margin-top: 1.25rem;
   padding-top: 1.25rem;
-  border-top: 1px solid var(--line);
+  border-top: 2px solid var(--line);
 }
 
 article[id] {
@@ -298,7 +298,7 @@ p.note {
 }
 
 .archive-source {
-  border-top: 1px solid var(--line);
+  border-top: 2px solid var(--line);
   padding-block: 1.3rem 2rem;
 }
 
@@ -372,7 +372,7 @@ p.note {
 }
 
 .site-footer {
-  border-top: 1px solid var(--line);
+  border-top: 2px solid var(--line);
   color: var(--muted);
   font-size: 0.9rem;
 }

@@ -1,0 +1,27 @@
+.person {
+  display: grid;
+  grid-template-columns: clamp(5rem, 12vw, 8rem) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(0.9rem, 3vw, 2rem);
+}
+
+.person-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 35%;
+  border: 1px solid var(--line);
+  border-radius: 0.15rem;
+  background: var(--paper);
+}
+
+.person-detail h3 {
+  scroll-margin-top: 1.5rem;
+}
+
+.person-detail h3 + p {
+  color: var(--accent);
+  font-size: 0.95rem;
+}

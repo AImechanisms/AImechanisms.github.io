@@ -1,0 +1,473 @@
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("./assets/cormorant-garamond-600.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --paper: #f7f5ed;
+  --ink: #272a23;
+  --muted: #565a50;
+  --accent: #874936;
+  --line: #cbc6b6;
+  --heading: "Cormorant Garamond", Georgia, serif;
+  --gutter: clamp(1.25rem, 5vw, 4.5rem);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font: 1rem/1.6 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+p, figure, h1, h2, h3 {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.22em;
+}
+
+a:hover {
+  color: var(--accent);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.frame {
+  width: min(81rem, 100% - var(--gutter) * 2);
+  margin-inline: auto;
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 1;
+  padding: 0.5rem 1rem;
+  background: var(--paper);
+  transform: translateY(-120%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+.site-header, .site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  padding-block: 1.35rem;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--line);
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.mark {
+  display: block;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem clamp(1rem, 2.5vw, 2.5rem);
+  font-size: 0.9rem;
+}
+
+nav a {
+  display: inline-flex;
+  align-items: center;
+  padding-block: 0.2rem;
+  text-decoration: none;
+}
+
+nav a:hover, nav a[aria-current="page"] {
+  text-decoration: underline;
+}
+
+nav a[aria-current="page"] {
+  color: var(--accent);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(13rem, 31%);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+  padding-block: clamp(2.5rem, 4.1vw, 4.25rem);
+}
+
+.affiliation {
+  margin-bottom: 1.25rem;
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 620;
+  letter-spacing: 0.065em;
+}
+
+h1, h2, h3 {
+  font-family: var(--heading);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: clamp(3.55rem, 6.7vw, 7rem);
+  line-height: 0.94;
+  letter-spacing: -0.035em;
+}
+
+.intro {
+  max-width: 37ch;
+  margin-block: 1.6rem 1.4rem;
+  color: var(--muted);
+  font-size: clamp(1.05rem, 1.55vw, 1.25rem);
+}
+
+.hero h1 {
+  max-width: 10ch;
+  text-wrap: balance;
+}
+
+.group-lead {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.group-lead a {
+  color: var(--ink);
+}
+
+.affiliation-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem clamp(1rem, 3vw, 2rem);
+  width: fit-content;
+  max-width: 100%;
+  margin: 1.4rem 0 0;
+  padding: 0.65rem 0 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+
+.affiliation-logos a {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
+.affiliation-logos img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: clamp(7.15rem, 17.5vw, 11rem);
+  max-height: 2.85rem;
+}
+
+.text-link {
+  color: var(--accent);
+  font-weight: 620;
+}
+
+.hero-art {
+  width: clamp(10rem, 16.5vw, 13.25rem);
+  max-width: 100%;
+  justify-self: center;
+}
+
+.hero-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+}
+
+.hero-art figcaption {
+  margin-top: 0.7rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.hero-art figcaption span {
+  display: block;
+  margin-top: 0.15rem;
+}
+
+.page-heading {
+  max-width: 62rem;
+  padding-block: clamp(2.75rem, 7vw, 5.5rem) clamp(2rem, 4vw, 3.75rem);
+}
+
+.page-heading h1 {
+  font-size: clamp(3.2rem, 7vw, 6rem);
+}
+
+.page-heading .intro {
+  max-width: 54ch;
+  margin-bottom: 0;
+}
+
+.section {
+  display: grid;
+  grid-template-columns: minmax(12rem, 31%) minmax(0, 1fr);
+  gap: clamp(1rem, 4vw, 4rem);
+  padding-block: clamp(2rem, 4.6vw, 4.5rem);
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 1rem;
+}
+
+h2 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+h3 {
+  margin-bottom: 0.2rem;
+  font-size: clamp(1.7rem, 3vw, 2.25rem);
+  line-height: 1.1;
+}
+
+.section-content {
+  max-width: 66ch;
+}
+
+.section-content p {
+  color: var(--muted);
+}
+
+.section-content p + p, .research-list article + p {
+  margin-top: 0.8rem;
+}
+
+.research-list h3 a {
+  text-decoration-color: var(--line);
+  text-decoration-thickness: 1px;
+}
+
+.research-list h3 a:hover {
+  text-decoration-color: currentColor;
+}
+
+.research-list p + article {
+  margin-top: 1.1rem;
+}
+
+.featured-papers h3, .archive-section h3 {
+  font: 600 clamp(1.05rem, 1.75vw, 1.35rem)/1.4 system-ui, sans-serif;
+  text-wrap: pretty;
+}
+
+.featured-papers h3 a, .archive-section h3 a {
+  text-decoration-color: var(--accent);
+}
+
+.featured-papers article > p:not(.publication-venue) {
+  margin-top: 0.45rem;
+  font-size: 0.95rem;
+}
+
+.featured-papers p.publication-venue, .archive-section p.entry-detail {
+  margin: 0 0 0.4rem;
+  color: var(--accent);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.research-list article + article {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+article[id] {
+  scroll-margin-top: 1.5rem;
+}
+
+p.note {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.entry-detail {
+  font-size: 0.9rem;
+}
+
+.publication-tools {
+  max-width: 51rem;
+}
+
+.archive-source {
+  border-top: 1px solid var(--line);
+  padding-block: 1.3rem 2rem;
+}
+
+.archive-section h2 {
+  font-size: clamp(2rem, 3.25vw, 2.9rem);
+  max-width: 13ch;
+  text-wrap: balance;
+}
+
+.publication-filters {
+  display: grid;
+  max-width: 38rem;
+  grid-template-columns: minmax(0, 1fr) minmax(7.5rem, 10rem);
+  gap: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+.publication-filters label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.publication-filters input, .publication-filters select {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #827e6f;
+  border-radius: 0;
+  color: var(--ink);
+  background-color: transparent;
+  font: inherit;
+}
+
+.publication-filters select {
+  appearance: none;
+  padding-right: 1.75rem;
+  background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%),
+    linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+  background-position: right 0.92rem center, right 0.62rem center;
+  background-size: 0.3rem 0.3rem;
+  background-repeat: no-repeat;
+}
+
+.publication-filters :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.publication-result {
+  margin-bottom: 1.6rem;
+}
+
+.contact-list {
+  margin: 0;
+}
+
+.contact-list dt {
+  font-weight: 650;
+}
+
+.contact-list dd {
+  margin-inline-start: 0;
+  color: var(--muted);
+}
+
+.contact-list dd + dt {
+  margin-top: 1rem;
+}
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 57rem) {
+  .site-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+}
+
+@media (max-width: 42rem) {
+  .site-header {
+    gap: 0.25rem;
+    padding-block: 0.75rem;
+  }
+
+  .site-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .hero, .section {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero h1 {
+    font-size: clamp(2.75rem, 11vw, 4.5rem);
+  }
+
+  .hero {
+    gap: 1.15rem;
+    padding-block: 1.85rem;
+  }
+
+  .hero-art {
+    display: grid;
+    grid-template-columns: clamp(4.5rem, 22vw, 6.25rem) minmax(0, 1fr);
+    align-items: end;
+    gap: 0.85rem;
+    width: 100%;
+  }
+
+  .hero-art figcaption {
+    margin: 0 0 0.25rem;
+  }
+
+  .publication-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (pointer: coarse), (max-width: 42rem) {
+  .wordmark, nav a {
+    min-height: 2.75rem;
+  }
+
+  nav {
+    row-gap: 0;
+  }
+}
+
+@media (forced-colors: active) {
+  .publication-filters select {
+    appearance: auto;
+    background-image: none;
+  }
+}

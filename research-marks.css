@@ -1,0 +1,50 @@
+.topic-mark {
+  display: block;
+  width: var(--topic-mark-size);
+  height: var(--topic-mark-size);
+}
+
+.topic-section {
+  --topic-mark-size: clamp(5.5rem, 8.5vw, 7rem);
+  --topic-gap: clamp(1.25rem, 3vw, 2.5rem);
+  display: block;
+}
+
+.topic-heading,
+.topic-summary {
+  display: grid;
+  grid-template-columns: var(--topic-mark-size) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--topic-gap);
+}
+
+.topic-heading h2 {
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  text-wrap: pretty;
+}
+
+.topic-section .section-content {
+  margin-inline-start: calc(var(--topic-mark-size) + var(--topic-gap));
+  margin-block-start: 0.35rem;
+}
+
+.topic-summary {
+  --topic-mark-size: clamp(3.75rem, 6vw, 4.5rem);
+  --topic-gap: clamp(0.75rem, 2vw, 1.25rem);
+}
+
+@media (max-width: 42rem) {
+  .topic-section {
+    --topic-mark-size: clamp(4.1rem, 15vw, 5rem);
+    --topic-gap: clamp(0.75rem, 3vw, 1.25rem);
+  }
+
+  .topic-heading h2 {
+    font-size: clamp(2rem, 8vw, 2.6rem);
+  }
+
+  .topic-section .section-content {
+    margin-inline-start: 0;
+    margin-block-start: 0.75rem;
+  }
+}

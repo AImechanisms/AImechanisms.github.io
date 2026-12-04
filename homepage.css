@@ -1,0 +1,72 @@
+.hero-artwork {
+  position: relative;
+  justify-self: center;
+  width: clamp(10rem, 16.5vw, 13.25rem);
+  max-width: 100%;
+}
+
+.hero-artwork .hero-art {
+  width: 100%;
+  margin: 0;
+}
+
+.artwork-story {
+  margin-top: 0.35rem;
+}
+
+.artwork-story summary {
+  width: fit-content;
+  color: var(--accent);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.artwork-story summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.artwork-story p {
+  margin-top: 0.35rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+}
+
+@media (width > 42rem) {
+  .artwork-story p {
+    position: absolute;
+    z-index: 1;
+    inset-block-start: 1rem;
+    inset-inline-end: 100%;
+    width: min(20rem, 50vw);
+    margin: 0;
+  }
+}
+
+@media (max-width: 42rem) {
+  .hero-artwork {
+    width: 100%;
+  }
+}
+
+@media (pointer: coarse) {
+  .artwork-story summary {
+    min-height: 2.75rem;
+    padding-block: 0.65rem;
+  }
+}
+
+.city-view img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+}
+
+.city-view figcaption {
+  margin-top: 0.65rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}

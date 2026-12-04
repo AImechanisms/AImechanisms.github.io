@@ -445,3 +445,6 @@ p.note {
 .funder-logos .logo-hector{height:4.5rem}
 .funder-logos .logo-carnegie{height:2.6rem}
 .funders-note{margin:1.25rem 0 0;font-size:.9rem}
+
+.section-flat{display:block}
+.section-flat .section-content{max-width:80ch}

@@ -8,11 +8,11 @@
 
 :root {
   color-scheme: light;
-  --paper: #f7f5ed;
+  --paper: #ffffff;
   --ink: #272a23;
   --muted: #565a50;
   --accent: #874936;
-  --line: #cbc6b6;
+  --line: #d9d9d9;
   --heading: "Cormorant Garamond", Georgia, serif;
   --gutter: clamp(1.25rem, 5vw, 4.5rem);
 }

@@ -91,8 +91,8 @@ a:focus-visible {
 .mark {
   display: block;
   flex: none;
-  width: 2.4rem;
-  height: 2.4rem;
+  width: auto;
+  height: 1.75rem;
 }
 
 nav {
@@ -187,10 +187,13 @@ h1 {
 .affiliation-logos img {
   display: block;
   width: auto;
-  height: auto;
-  max-width: clamp(7.15rem, 17.5vw, 11rem);
-  max-height: 2.85rem;
+  max-width: 100%;
 }
+
+/* Each logo gets its own height so the three read at the same visual weight. */
+.affiliation-logos .logo-ellis { width: 12.5rem; height: auto; }
+.affiliation-logos .logo-mpi { height: 2.1rem; }
+.affiliation-logos .logo-tai { height: 2.2rem; }
 
 .text-link {
   color: var(--accent);

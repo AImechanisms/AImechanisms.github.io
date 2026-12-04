@@ -57,16 +57,3 @@
     padding-block: 0.65rem;
   }
 }
-
-.city-view img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border: 1px solid var(--line);
-}
-
-.city-view figcaption {
-  margin-top: 0.65rem;
-  color: var(--muted);
-  font-size: 0.85rem;
-}

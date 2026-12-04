@@ -433,6 +433,7 @@ p.note {
 }
 
 .no-dividers article + article {
+  margin-top: 2.5rem;
   padding-top: 0;
   border-top: 0;
 }

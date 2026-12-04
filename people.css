@@ -25,3 +25,7 @@
   color: var(--accent);
   font-size: 0.95rem;
 }
+
+.person-no-photo {
+  grid-template-columns: minmax(0, 1fr);
+}

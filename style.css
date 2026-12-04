@@ -221,6 +221,10 @@ h1 {
   margin-top: 0;
 }
 
+.page-heading-split.title-two-lines .page-heading-text {
+  padding-top: 2rem;
+}
+
 .page-heading-split .page-heading-text .intro + .intro {
   margin-top: 0.9rem;
 }
@@ -425,6 +429,10 @@ p.note {
 
   .hero, .section, .page-heading-split {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .page-heading-split.title-two-lines .page-heading-text {
+    padding-top: 0;
   }
 
   .hero {

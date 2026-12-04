@@ -9,7 +9,7 @@ The public roster and affiliations were checked against [ELLIS Institute Tübing
 - **Homepage and navigation** — Update the name, university affiliation, introduction, and selected work in `index.html`. If you change the lab name or navigation, update the shared header and footer markup in each HTML page.
 - **Research and people** — Edit the themes and collaborations in `research.html`, and add confirmed members, roles, alumni, and profile links to `people.html`.
 - **Publications** — Add DOI, preprint, code, or data links as available. Give each article a unique ID and a `data-publication-year` matching the publication year. Sections that participate in filtering use `data-publication-group`. The built-in filters read the rendered entries, so no search index or configuration needs updating. Point the homepage's selected work at the new IDs.
-- **Code, teaching, news, and opportunities** — Update `code.html`, `teaching.html`, `news.html`, and `join.html` with the group's actual releases, courses, announcements, and application links.
+- **Code, news, and opportunities** — Update `code.html`, `news.html`, and `join.html` with the group's actual releases, announcements, and application links.
 - **Contact and notices** — Fill in the official email and address in `contact.html`. Replace the draft text in `site-information.html` with the university-approved imprint and privacy information before publishing.
 
 ## Publish on GitHub Pages

@@ -205,6 +205,10 @@ h1 {
   margin-bottom: 0;
 }
 
+.page-heading .intro + .intro {
+  margin-top: 0.9rem;
+}
+
 .page-heading-split {
   display: grid;
   grid-template-columns: minmax(12rem, 31%) minmax(0, 1fr);

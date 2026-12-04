@@ -426,3 +426,9 @@ p.note {
     background-image: none;
   }
 }
+
+.section h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}

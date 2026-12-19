@@ -316,10 +316,6 @@ p.note {
   font-size: 0.9rem;
 }
 
-.publication-tools {
-  max-width: 51rem;
-}
-
 .archive-source {
   border-top: 2px solid var(--line);
   padding-block: 1.3rem 2rem;
@@ -329,40 +325,6 @@ p.note {
   font-size: clamp(2rem, 3.25vw, 2.9rem);
   max-width: 13ch;
   text-wrap: balance;
-}
-
-.publication-filters {
-  display: grid;
-  max-width: 38rem;
-  margin-bottom: 0.6rem;
-}
-
-.publication-filters label {
-  display: block;
-  margin-bottom: 0.25rem;
-  font-size: 0.9rem;
-  font-weight: 600;
-}
-
-.publication-filters input {
-  width: 100%;
-  min-width: 0;
-  min-height: 2.75rem;
-  padding: 0.5rem 0.75rem;
-  border: 1px solid #827e6f;
-  border-radius: 0;
-  color: var(--ink);
-  background-color: transparent;
-  font: inherit;
-}
-
-.publication-filters :focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 3px;
-}
-
-.publication-result {
-  margin-bottom: 1.6rem;
 }
 
 .contact-list {
@@ -466,4 +428,3 @@ p.note {
 .section-flat{display:block}
 .section-flat .section-content{max-width:80ch}
 
-.research-list > p.papers-note { margin-top: 3rem; }

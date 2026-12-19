@@ -5,16 +5,14 @@ function normalizeSearchText(text) {
 function enablePublicationFilters() {
   const form = document.getElementById("publication-filters");
   const query = document.getElementById("publication-query");
-  const yearSelect = document.getElementById("publication-year");
   const status = document.getElementById("publication-result");
 
-  if (!form || !query || !yearSelect || !status) return;
+  if (!form || !query || !status) return;
 
   const groups = Array.from(document.querySelectorAll("[data-publication-group]"), (group) => ({
     element: group,
     entries: Array.from(group.querySelectorAll("article[data-publication-year]"), (article) => ({
       element: article,
-      year: article.dataset.publicationYear,
       searchText: normalizeSearchText(`${article.textContent} ${article.dataset.publicationYear}`),
     })),
   }));
@@ -22,28 +20,16 @@ function enablePublicationFilters() {
 
   if (!entries.length) return;
 
-  const years = [...new Set(entries.map((entry) => entry.year).filter(Boolean))]
-    .sort((first, second) => Number(second) - Number(first));
-
-  for (const year of years) {
-    const option = document.createElement("option");
-    option.value = year;
-    option.textContent = year;
-    yearSelect.append(option);
-  }
-
   function applyFilters() {
     const terms = normalizeSearchText(query.value).split(" ").filter(Boolean);
-    const selectedYear = yearSelect.value;
     let totalVisible = 0;
 
     for (const group of groups) {
       let groupVisible = 0;
 
       for (const entry of group.entries) {
-        const matchesYear = !selectedYear || entry.year === selectedYear;
         const matchesQuery = terms.every((term) => entry.searchText.includes(term));
-        entry.element.hidden = !(matchesYear && matchesQuery);
+        entry.element.hidden = !matchesQuery;
         if (!entry.element.hidden) groupVisible += 1;
       }
 
@@ -52,7 +38,7 @@ function enablePublicationFilters() {
     }
 
     if (totalVisible === 0) {
-      status.textContent = "No publications match these filters.";
+      status.textContent = "No publications match this search.";
     } else {
       const label = totalVisible === 1 ? "publication" : "publications";
       status.textContent = `${totalVisible} ${label}`;
@@ -60,7 +46,6 @@ function enablePublicationFilters() {
   }
 
   query.addEventListener("input", applyFilters);
-  yearSelect.addEventListener("change", applyFilters);
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     applyFilters();

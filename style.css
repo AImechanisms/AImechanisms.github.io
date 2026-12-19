@@ -488,3 +488,5 @@ p.note {
 
 .section-flat{display:block}
 .section-flat .section-content{max-width:80ch}
+
+.research-list > p.papers-note { margin-top: 3rem; }

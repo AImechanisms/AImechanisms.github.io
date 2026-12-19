@@ -473,7 +473,7 @@ p.note {
 }
 
 .no-dividers article + article {
-  margin-top: 1.65rem;
+  margin-top: 1.25rem;
   padding-top: 0;
   border-top: 0;
 }
